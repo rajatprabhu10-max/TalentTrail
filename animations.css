@@ -1,0 +1,71 @@
+/* TalentTrail - scroll and live animations (visual only) */
+
+.tt-hidden { opacity: 0 !important; }
+
+/* Scroll progress bar */
+.tt-progress {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 4px;
+    background: linear-gradient(90deg, #7c3aed, #3b82f6, #22c55e);
+    transform: scaleX(0);
+    transform-origin: left;
+    z-index: 10000;
+    pointer-events: none;
+}
+
+@media (prefers-reduced-motion: no-preference) {
+    /* `translate`, `scale` and `rotate` don't override existing `transform` styles */
+    .welcome-icon,
+    .hero-icon {
+        animation: tt-float 4s ease-in-out infinite;
+    }
+
+    .welcome,
+    .hero {
+        background-size: 180% 180%;
+        animation: tt-shimmer 10s ease-in-out infinite;
+    }
+
+    .stat-card,
+    .opportunity-card,
+    .event-card,
+    .scholarship-card,
+    .application-card,
+    .event-item,
+    .topic-card {
+        transition: translate .25s ease, box-shadow .25s ease, transform .25s ease;
+    }
+
+    .stat-card:hover,
+    .opportunity-card:hover,
+    .application-card:hover,
+    .event-item:hover,
+    .topic-card:hover {
+        translate: 0 -5px;
+        box-shadow: 0 12px 28px rgba(76, 29, 149, .14);
+    }
+
+    .op-icon,
+    .stat-icon {
+        transition: scale .25s ease, rotate .25s ease;
+    }
+
+    .opportunity-card:hover .op-icon,
+    .stat-card:hover .stat-icon {
+        scale: 1.15;
+        rotate: -8deg;
+    }
+}
+
+@keyframes tt-float {
+    0%, 100% { translate: 0 0; rotate: -3deg; }
+    50%      { translate: 0 -12px; rotate: 4deg; }
+}
+
+@keyframes tt-shimmer {
+    0%, 100% { background-position: 0% 50%; }
+    50%      { background-position: 100% 50%; }
+}
