@@ -1,0 +1,311 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Settings | TalentTrail</title>
+    <link rel="stylesheet" href="settings.css">
+</head>
+<body>
+
+    <aside class="sidebar">
+        <div class="logo">Talent<span>Trail.</span></div>
+
+        <p class="menu-title">MENU</p>
+
+        <nav>
+            <a href="dashboard.html">▦ Dashboard</a>
+            <a href="profile.html">♙ My Profile</a>
+            <a href="events.html">◷ Events</a>
+            <a href="scholarships.html">🎓 Scholarships</a>
+            <a href="calendar.html">▣ Calendar</a>
+            <a href="applications.html">▤ My Applications</a>
+            <a href="documents.html">▧ My Documents</a>
+            <a href="helpbot.html">✧ AI Helpbot</a>
+            <a href="settings.html" class="active">⚙ Settings</a>
+        </nav>
+
+        <div class="sidebar-bottom">
+            <p>Explore. Apply. Achieve.</p>
+            <small>TalentTrail Student Portal</small>
+        </div>
+    </aside>
+
+    <main class="main-content">
+
+        <header class="topbar">
+            <div>
+                <h2>Settings</h2>
+                <p>Manage your account and preferences.</p>
+            </div>
+            <div class="user-icon">S</div>
+        </header>
+
+        <section class="hero">
+            <div>
+                <span class="hero-label">ACCOUNT PREFERENCES</span>
+                <h1>Manage Your Settings ⚙️</h1>
+                <p>Customize your TalentTrail experience.</p>
+            </div>
+            <div class="hero-icon">🔧</div>
+        </section>
+
+        <div class="settings-layout">
+
+            <!-- Settings navigation -->
+
+            <aside class="settings-menu">
+                <button class="settings-tab active" data-section="account">
+                    👤 Account Information
+                </button>
+
+                <button class="settings-tab" data-section="password">
+                    🔒 Change Password
+                </button>
+
+                <button class="settings-tab" data-section="notifications">
+                    🔔 Notifications
+                </button>
+
+                <button class="settings-tab" data-section="privacy">
+                    🛡️ Privacy Settings
+                </button>
+            </aside>
+
+            <!-- Settings content -->
+
+            <div class="settings-content">
+
+                <!-- Account Information -->
+
+                <section class="settings-panel active" id="account">
+
+                    <div class="section-heading">
+                        <h2>Account Information</h2>
+                        <p>Update your basic account details.</p>
+                    </div>
+
+                    <div class="profile-avatar">
+                        <div class="large-avatar">S</div>
+                        <div>
+                            <h3>Student Account</h3>
+                            <p>Manage your personal information.</p>
+                        </div>
+                    </div>
+
+                    <form id="accountForm">
+
+                        <div class="form-grid">
+
+                            <div class="form-group">
+                                <label for="fullName">Full Name</label>
+                                <input type="text" id="fullName"
+                                    placeholder="Enter your full name">
+                            </div>
+
+                            <div class="form-group">
+                                <label for="email">Email Address</label>
+                                <input type="email" id="email"
+                                    placeholder="Enter your email">
+                            </div>
+
+                            <div class="form-group">
+                                <label for="phone">Phone Number</label>
+                                <input type="tel" id="phone"
+                                    placeholder="Enter your phone number">
+                            </div>
+
+                            <div class="form-group">
+                                <label for="college">College Name</label>
+                                <input type="text" id="college"
+                                    placeholder="Enter your college name">
+                            </div>
+
+                        </div>
+
+                        <button type="submit" class="primary-btn">
+                            Save Changes
+                        </button>
+
+                    </form>
+
+                </section>
+
+                <!-- Change Password -->
+
+                <section class="settings-panel" id="password">
+
+                    <div class="section-heading">
+                        <h2>Change Password</h2>
+                        <p>Update your account password.</p>
+                    </div>
+
+                    <form id="passwordForm">
+
+                        <div class="form-group">
+                            <label for="currentPassword">Current Password</label>
+                            <input type="password" id="currentPassword"
+                                placeholder="Enter current password" required>
+                        </div>
+
+                        <div class="form-group">
+                            <label for="newPassword">New Password</label>
+                            <input type="password" id="newPassword"
+                                placeholder="Enter new password" required>
+                        </div>
+
+                        <div class="form-group">
+                            <label for="confirmPassword">Confirm New Password</label>
+                            <input type="password" id="confirmPassword"
+                                placeholder="Confirm new password" required>
+                        </div>
+
+                        <p class="password-note">
+                            Use a strong password with at least 8 characters.
+                        </p>
+
+                        <button type="submit" class="primary-btn">
+                            Update Password
+                        </button>
+
+                        <p id="passwordMessage" class="message"></p>
+
+                    </form>
+
+                </section>
+
+                <!-- Notifications -->
+
+                <section class="settings-panel" id="notifications">
+
+                    <div class="section-heading">
+                        <h2>Notification Preferences</h2>
+                        <p>Choose which updates you want to receive.</p>
+                    </div>
+
+                    <div class="setting-option">
+                        <div>
+                            <h4>Event Updates</h4>
+                            <p>Receive updates about upcoming events and registrations.</p>
+                        </div>
+                        <label class="switch">
+                            <input type="checkbox" id="eventNotifications">
+                            <span class="slider"></span>
+                        </label>
+                    </div>
+
+                    <div class="setting-option">
+                        <div>
+                            <h4>Scholarship Alerts</h4>
+                            <p>Get notifications about new scholarship opportunities.</p>
+                        </div>
+                        <label class="switch">
+                            <input type="checkbox" id="scholarshipNotifications">
+                            <span class="slider"></span>
+                        </label>
+                    </div>
+
+                    <div class="setting-option">
+                        <div>
+                            <h4>Deadline Reminders</h4>
+                            <p>Receive reminders about important application deadlines.</p>
+                        </div>
+                        <label class="switch">
+                            <input type="checkbox" id="deadlineNotifications">
+                            <span class="slider"></span>
+                        </label>
+                    </div>
+
+                    <div class="setting-option">
+                        <div>
+                            <h4>Application Status Updates</h4>
+                            <p>Get updates when your application status changes.</p>
+                        </div>
+                        <label class="switch">
+                            <input type="checkbox" id="applicationNotifications">
+                            <span class="slider"></span>
+                        </label>
+                    </div>
+
+                    <button class="primary-btn" id="saveNotifications">
+                        Save Preferences
+                    </button>
+
+                </section>
+
+                <!-- Privacy -->
+
+                <section class="settings-panel" id="privacy">
+
+                    <div class="section-heading">
+                        <h2>Privacy Settings</h2>
+                        <p>Control how your profile information is displayed.</p>
+                    </div>
+
+                    <div class="setting-option">
+                        <div>
+                            <h4>Public Student Profile</h4>
+                            <p>Allow other users to view your student profile.</p>
+                        </div>
+                        <label class="switch">
+                            <input type="checkbox" id="publicProfile">
+                            <span class="slider"></span>
+                        </label>
+                    </div>
+
+                    <div class="setting-option">
+                        <div>
+                            <h4>Show Skills</h4>
+                            <p>Allow your skills to be visible on your profile.</p>
+                        </div>
+                        <label class="switch">
+                            <input type="checkbox" id="showSkills">
+                            <span class="slider"></span>
+                        </label>
+                    </div>
+
+                    <div class="setting-option">
+                        <div>
+                            <h4>Show Achievements</h4>
+                            <p>Allow other users to see your achievements.</p>
+                        </div>
+                        <label class="switch">
+                            <input type="checkbox" id="showAchievements">
+                            <span class="slider"></span>
+                        </label>
+                    </div>
+
+                    <button class="primary-btn" id="savePrivacy">
+                        Save Privacy Settings
+                    </button>
+
+                </section>
+
+                <!-- Logout -->
+
+                <section class="logout-section">
+                    <div>
+                        <h3>Logout from TalentTrail</h3>
+                        <p>End your current session on this device.</p>
+                    </div>
+
+                    <button class="logout-btn" id="logoutBtn">
+                        Logout
+                    </button>
+                </section>
+
+                <p id="saveMessage" class="save-message"></p>
+
+            </div>
+        </div>
+
+        <footer>
+            © 2026 TalentTrail. All rights reserved.
+        </footer>
+
+    </main>
+
+    <script src="settings.js"></script>
+</body>
+</html>

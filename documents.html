@@ -1,0 +1,164 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My Documents | TalentTrail</title>
+    <link rel="stylesheet" href="documents.css">
+</head>
+<body>
+
+    <aside class="sidebar">
+        <div class="logo">Talent<span>Trail.</span></div>
+
+        <p class="menu-title">MENU</p>
+
+        <nav>
+            <a href="dashboard.html">▦ Dashboard</a>
+            <a href="profile.html">♙ My Profile</a>
+            <a href="events.html">◷ Events</a>
+            <a href="scholarships.html">🎓 Scholarships</a>
+            <a href="calendar.html">▣ Calendar</a>
+            <a href="applications.html">▤ My Applications</a>
+            <a href="documents.html" class="active">▧ My Documents</a>
+            <a href="helpbot.html">✧ AI Helpbot</a>
+            <a href="settings.html">⚙ Settings</a>
+        </nav>
+
+        <div class="sidebar-bottom">
+            <p>Explore. Apply. Achieve.</p>
+            <small>TalentTrail Student Portal</small>
+        </div>
+    </aside>
+
+    <main class="main-content">
+
+        <header class="topbar">
+            <div>
+                <h2>My Documents</h2>
+                <p>Manage all your important documents in one place.</p>
+            </div>
+            <div class="user-icon">S</div>
+        </header>
+
+        <section class="hero">
+            <div>
+                <span class="hero-label">DOCUMENT MANAGEMENT</span>
+                <h1>Your Documents, One Place! 📁</h1>
+                <p>Upload and organize your academic and personal documents.</p>
+            </div>
+            <div class="hero-icon">📂</div>
+        </section>
+
+        <!-- Document statistics -->
+
+        <section class="stats-grid">
+            <div class="stat-card">
+                <div class="stat-icon purple">📄</div>
+                <p>Total Documents</p>
+                <h2 id="totalDocuments">0</h2>
+            </div>
+
+            <div class="stat-card">
+                <div class="stat-icon orange">📑</div>
+                <p>PDF Documents</p>
+                <h2 id="pdfDocuments">0</h2>
+            </div>
+
+            <div class="stat-card">
+                <div class="stat-icon green">🖼️</div>
+                <p>Images</p>
+                <h2 id="imageDocuments">0</h2>
+            </div>
+        </section>
+
+        <!-- Upload section -->
+
+        <section class="upload-section">
+            <div class="section-heading">
+                <h2>Upload New Document</h2>
+                <p>Select a file from your computer to add it to your documents.</p>
+            </div>
+
+            <div class="upload-box" id="uploadBox">
+                <div class="upload-icon">☁️</div>
+                <h3>Upload Your Documents</h3>
+                <p>Choose a file from your computer</p>
+
+                <input
+                    type="file"
+                    id="fileInput"
+                    accept=".pdf,.jpg,.jpeg,.png,.doc,.docx"
+                    hidden
+                >
+
+                <button class="upload-btn" id="chooseFileBtn">
+                    Choose File
+                </button>
+
+                <p class="file-note">
+                    PDF, JPG, PNG, DOC and DOCX · Maximum 10 MB per file
+                </p>
+            </div>
+
+            <div class="upload-form">
+                <div>
+                    <label for="documentCategory">Document Category</label>
+                    <select id="documentCategory">
+                        <option value="Academic">Academic</option>
+                        <option value="Certificate">Certificate</option>
+                        <option value="Resume">Resume</option>
+                        <option value="Identity Proof">Identity Proof</option>
+                        <option value="Other">Other</option>
+                    </select>
+                </div>
+
+                <p id="selectedFileName">No file selected</p>
+            </div>
+
+            <p id="uploadMessage" class="upload-message"></p>
+        </section>
+
+        <!-- Documents list -->
+
+        <section class="documents-section">
+            <div class="section-heading">
+                <h2>My Uploaded Documents</h2>
+                <p>View, download or delete your saved documents.</p>
+            </div>
+
+            <div class="document-toolbar">
+                <input
+                    type="text"
+                    id="searchInput"
+                    placeholder="Search documents..."
+                >
+
+                <select id="categoryFilter">
+                    <option value="all">All Categories</option>
+                    <option value="Academic">Academic</option>
+                    <option value="Certificate">Certificate</option>
+                    <option value="Resume">Resume</option>
+                    <option value="Identity Proof">Identity Proof</option>
+                    <option value="Other">Other</option>
+                </select>
+            </div>
+
+            <div id="documentList" class="document-list"></div>
+
+            <div id="emptyMessage" class="empty-message">
+                <div>📂</div>
+                <h3>No documents uploaded yet</h3>
+                <p>Upload your first document to get started.</p>
+            </div>
+        </section>
+
+        <footer>
+            © 2026 TalentTrail. All rights reserved.
+        </footer>
+
+    </main>
+
+    <script src="documents.js"></script>
+</body>
+</html>

@@ -1,0 +1,194 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AI Helpbot | TalentTrail</title>
+    <link rel="stylesheet" href="helpbot.css">
+</head>
+<body>
+
+    <aside class="sidebar">
+        <div class="logo">Talent<span>Trail.</span></div>
+
+        <p class="menu-title">MENU</p>
+
+        <nav>
+            <a href="dashboard.html">▦ Dashboard</a>
+            <a href="profile.html">♙ My Profile</a>
+            <a href="events.html">◷ Events</a>
+            <a href="scholarships.html">🎓 Scholarships</a>
+            <a href="calendar.html">▣ Calendar</a>
+            <a href="applications.html">▤ My Applications</a>
+            <a href="documents.html">▧ My Documents</a>
+            <a href="helpbot.html" class="active">✧ AI Helpbot</a>
+            <a href="settings.html">⚙ Settings</a>
+        </nav>
+
+        <div class="sidebar-bottom">
+            <p>Explore. Apply. Achieve.</p>
+            <small>TalentTrail Student Portal</small>
+        </div>
+    </aside>
+
+    <main class="main-content">
+
+        <header class="topbar">
+            <div>
+                <h2>AI Helpbot</h2>
+                <p>Your personal student opportunity assistant.</p>
+            </div>
+            <div class="user-icon">S</div>
+        </header>
+
+        <section class="hero">
+            <div>
+                <span class="hero-label">YOUR SMART ASSISTANT</span>
+                <h1>How Can I Help You Today? ✨</h1>
+                <p>Ask questions and get guidance for your student journey.</p>
+            </div>
+            <div class="hero-icon">🤖</div>
+        </section>
+
+        <section class="chat-layout">
+
+            <!-- Chat area -->
+
+            <div class="chat-container">
+
+                <div class="chat-header">
+                    <div class="bot-avatar">🤖</div>
+
+                    <div>
+                        <h3>TalentTrail Assistant</h3>
+                        <p><span class="online-dot"></span> Online Assistant</p>
+                    </div>
+
+                    <button id="clearChatBtn" class="clear-btn">
+                        Clear Chat
+                    </button>
+                </div>
+
+                <!-- Messages -->
+
+                <div class="chat-messages" id="chatMessages">
+
+                    <div class="message bot-message">
+                        <div class="message-avatar">🤖</div>
+
+                        <div class="message-content">
+                            <p>Hello! 👋 Welcome to TalentTrail.</p>
+                            <p>
+                                I'm your student assistant. I can help you
+                                understand scholarships, events, applications
+                                and required documents.
+                            </p>
+                            <p>What would you like to know today?</p>
+                        </div>
+                    </div>
+
+                </div>
+
+                <!-- Suggested questions -->
+
+                <div class="suggestions">
+                    <p>Suggested Questions</p>
+
+                    <div class="suggestion-buttons">
+                        <button class="suggestion-btn"
+                            data-question="How can I find scholarships?">
+                            🎓 Find Scholarships
+                        </button>
+
+                        <button class="suggestion-btn"
+                            data-question="How do I register for events?">
+                            💻 Event Registration
+                        </button>
+
+                        <button class="suggestion-btn"
+                            data-question="What documents should I upload?">
+                            📁 Required Documents
+                        </button>
+
+                        <button class="suggestion-btn"
+                            data-question="How can I improve my student profile?">
+                            👤 Improve My Profile
+                        </button>
+                    </div>
+                </div>
+
+                <!-- Message input -->
+
+                <div class="chat-input-area">
+
+                    <input
+                        type="text"
+                        id="userInput"
+                        placeholder="Type your question here..."
+                        autocomplete="off"
+                    >
+
+                    <button id="sendBtn">➤ Send</button>
+
+                </div>
+
+                <p class="chat-note">
+                    TalentTrail Assistant provides general guidance.
+                    Always verify official eligibility and deadlines.
+                </p>
+
+            </div>
+
+            <!-- Help topics -->
+
+            <aside class="help-topics">
+
+                <h3>Explore Help Topics</h3>
+                <p>Choose a topic to learn more.</p>
+
+                <button class="topic-card" data-question="Tell me about events and hackathons.">
+                    <span>💻</span>
+                    <div>
+                        <h4>Events</h4>
+                        <small>Hackathons, workshops and volunteering</small>
+                    </div>
+                </button>
+
+                <button class="topic-card" data-question="Explain scholarship eligibility.">
+                    <span>🎓</span>
+                    <div>
+                        <h4>Scholarships</h4>
+                        <small>Eligibility, benefits and deadlines</small>
+                    </div>
+                </button>
+
+                <button class="topic-card" data-question="How can I track my applications?">
+                    <span>📋</span>
+                    <div>
+                        <h4>Applications</h4>
+                        <small>Track application status</small>
+                    </div>
+                </button>
+
+                <button class="topic-card" data-question="Which skills should students develop?">
+                    <span>🚀</span>
+                    <div>
+                        <h4>Career Guidance</h4>
+                        <small>Skills and student opportunities</small>
+                    </div>
+                </button>
+
+            </aside>
+
+        </section>
+
+        <footer>
+            © 2026 TalentTrail. All rights reserved.
+        </footer>
+
+    </main>
+
+    <script src="helpbot.js"></script>
+</body>
+</html>

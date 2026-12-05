@@ -1,0 +1,510 @@
+
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap');
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Inter', sans-serif;
+    background: #f7f8fc;
+    color: #20243a;
+}
+
+/* Sidebar */
+
+.sidebar {
+    width: 245px;
+    height: 100vh;
+    background: white;
+    position: fixed;
+    left: 0;
+    top: 0;
+    padding: 30px 20px;
+    border-right: 1px solid #eceef4;
+    display: flex;
+    flex-direction: column;
+}
+
+.logo {
+    font-size: 24px;
+    font-weight: 800;
+    color: #7664e8;
+    margin-bottom: 45px;
+}
+
+.logo span {
+    color: #20243a;
+}
+
+.menu-title {
+    color: #a1a4b5;
+    font-size: 11px;
+    font-weight: 700;
+    margin-bottom: 18px;
+    letter-spacing: 1px;
+}
+
+.sidebar nav {
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+}
+
+.sidebar nav a {
+    text-decoration: none;
+    color: #64677a;
+    padding: 13px 12px;
+    border-radius: 9px;
+    font-size: 13px;
+    font-weight: 500;
+}
+
+.sidebar nav a:hover,
+.sidebar nav a.active {
+    background: #f0edff;
+    color: #725fe5;
+}
+
+.sidebar-bottom {
+    margin-top: auto;
+    color: #777b8e;
+    font-size: 12px;
+    line-height: 1.8;
+}
+
+/* Main content */
+
+.main-content {
+    margin-left: 245px;
+    width: calc(100% - 245px);
+    padding: 30px 40px;
+}
+
+.topbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 28px;
+}
+
+.topbar h2 {
+    font-size: 23px;
+    margin-bottom: 7px;
+}
+
+.topbar p {
+    color: #85889a;
+    font-size: 13px;
+}
+
+.user-icon {
+    width: 42px;
+    height: 42px;
+    background: #7664e8;
+    color: white;
+    border-radius: 50%;
+    display: grid;
+    place-items: center;
+    font-weight: 700;
+}
+
+/* Hero */
+
+.hero {
+    background: linear-gradient(110deg, #7060df, #9b82ef);
+    padding: 32px;
+    border-radius: 17px;
+    color: white;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 28px;
+}
+
+.hero-label {
+    font-size: 11px;
+    letter-spacing: 1.5px;
+    font-weight: 700;
+    opacity: 0.8;
+}
+
+.hero h1 {
+    font-size: 28px;
+    margin: 14px 0;
+}
+
+.hero p {
+    font-size: 13px;
+    opacity: 0.9;
+}
+
+.hero-icon {
+    font-size: 55px;
+    padding-right: 20px;
+}
+
+/* Settings layout */
+
+.settings-layout {
+    display: grid;
+    grid-template-columns: 230px minmax(0, 1fr);
+    gap: 22px;
+    align-items: start;
+}
+
+.settings-menu,
+.settings-content {
+    background: white;
+    border: 1px solid #eceef4;
+    border-radius: 14px;
+}
+
+.settings-menu {
+    padding: 14px;
+}
+
+.settings-tab {
+    display: block;
+    width: 100%;
+    padding: 14px 12px;
+    margin-bottom: 7px;
+    border: none;
+    background: white;
+    color: #64677a;
+    border-radius: 8px;
+    text-align: left;
+    font-family: inherit;
+    font-size: 12px;
+    cursor: pointer;
+}
+
+.settings-tab:hover,
+.settings-tab.active {
+    background: #f0edff;
+    color: #725fe5;
+    font-weight: 600;
+}
+
+.settings-content {
+    padding: 26px;
+}
+
+.settings-panel {
+    display: none;
+}
+
+.settings-panel.active {
+    display: block;
+}
+
+.section-heading {
+    margin-bottom: 24px;
+}
+
+.section-heading h2 {
+    font-size: 19px;
+    margin-bottom: 8px;
+}
+
+.section-heading p {
+    color: #85889a;
+    font-size: 12px;
+}
+
+/* Account information */
+
+.profile-avatar {
+    display: flex;
+    align-items: center;
+    gap: 14px;
+    padding: 17px;
+    background: #faf9ff;
+    border-radius: 10px;
+    margin-bottom: 24px;
+}
+
+.large-avatar {
+    width: 55px;
+    height: 55px;
+    border-radius: 50%;
+    background: #7664e8;
+    color: white;
+    display: grid;
+    place-items: center;
+    font-size: 22px;
+    font-weight: 700;
+}
+
+.profile-avatar h3 {
+    font-size: 14px;
+    margin-bottom: 6px;
+}
+
+.profile-avatar p {
+    font-size: 11px;
+    color: #85889a;
+}
+
+.form-grid {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 18px;
+}
+
+.form-group {
+    margin-bottom: 18px;
+}
+
+.form-group label {
+    display: block;
+    font-size: 12px;
+    font-weight: 600;
+    margin-bottom: 9px;
+}
+
+.form-group input {
+    width: 100%;
+    padding: 12px;
+    border: 1px solid #e5e6ed;
+    border-radius: 8px;
+    outline: none;
+    font-family: inherit;
+    font-size: 12px;
+}
+
+.form-group input:focus {
+    border-color: #7664e8;
+}
+
+/* Buttons */
+
+.primary-btn {
+    background: #7664e8;
+    color: white;
+    border: none;
+    padding: 12px 20px;
+    border-radius: 8px;
+    font-family: inherit;
+    font-size: 12px;
+    font-weight: 600;
+    cursor: pointer;
+}
+
+.primary-btn:hover {
+    background: #5f4dcc;
+}
+
+.password-note {
+    font-size: 11px;
+    color: #85889a;
+    margin: 0 0 18px;
+}
+
+.message,
+.save-message {
+    margin-top: 15px;
+    font-size: 12px;
+    color: #26966b;
+}
+
+/* Notification and privacy options */
+
+.setting-option {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 15px;
+    padding: 19px 0;
+    border-bottom: 1px solid #eceef4;
+}
+
+.setting-option h4 {
+    font-size: 13px;
+    margin-bottom: 6px;
+}
+
+.setting-option p {
+    color: #85889a;
+    font-size: 11px;
+    line-height: 1.6;
+}
+
+/* Toggle switch */
+
+.switch {
+    position: relative;
+    display: inline-block;
+    width: 43px;
+    min-width: 43px;
+    height: 23px;
+}
+
+.switch input {
+    opacity: 0;
+    width: 0;
+    height: 0;
+}
+
+.slider {
+    position: absolute;
+    cursor: pointer;
+    inset: 0;
+    background: #d8d9e1;
+    border-radius: 30px;
+    transition: 0.3s;
+}
+
+.slider::before {
+    content: "";
+    position: absolute;
+    width: 17px;
+    height: 17px;
+    left: 3px;
+    bottom: 3px;
+    background: white;
+    border-radius: 50%;
+    transition: 0.3s;
+}
+
+.switch input:checked + .slider {
+    background: #7664e8;
+}
+
+.switch input:checked + .slider::before {
+    transform: translateX(20px);
+}
+
+/* Logout */
+
+.logout-section {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 15px;
+    padding: 20px;
+    background: #fffafa;
+    border: 1px solid #ffe1e1;
+    border-radius: 10px;
+    margin-top: 30px;
+}
+
+.logout-section h3 {
+    font-size: 14px;
+    margin-bottom: 6px;
+}
+
+.logout-section p {
+    font-size: 11px;
+    color: #85889a;
+}
+
+.logout-btn {
+    padding: 10px 17px;
+    border: none;
+    border-radius: 7px;
+    background: #ffe9e9;
+    color: #d44f4f;
+    font-size: 11px;
+    font-weight: 600;
+    cursor: pointer;
+}
+
+.logout-btn:hover {
+    background: #d44f4f;
+    color: white;
+}
+
+footer {
+    text-align: center;
+    color: #999cad;
+    font-size: 11px;
+    padding: 30px 0;
+}
+
+/* Responsive */
+
+@media (max-width: 1000px) {
+    .settings-layout {
+        grid-template-columns: 1fr;
+    }
+
+    .settings-menu {
+        display: grid;
+        grid-template-columns: repeat(2, 1fr);
+        gap: 5px;
+    }
+
+    .settings-tab {
+        margin: 0;
+    }
+}
+
+@media (max-width: 750px) {
+    .sidebar {
+        position: relative;
+        width: 100%;
+        height: auto;
+        padding: 15px;
+    }
+
+    .logo {
+        margin-bottom: 15px;
+    }
+
+    .menu-title,
+    .sidebar-bottom {
+        display: none;
+    }
+
+    .sidebar nav {
+        flex-direction: row;
+        flex-wrap: wrap;
+    }
+
+    .sidebar nav a {
+        font-size: 11px;
+        padding: 9px;
+    }
+
+    .main-content {
+        margin-left: 0;
+        width: 100%;
+        padding: 20px;
+    }
+
+    .hero h1 {
+        font-size: 21px;
+    }
+}
+
+@media (max-width: 500px) {
+    .hero {
+        padding: 22px;
+    }
+
+    .hero-icon {
+        font-size: 35px;
+        padding: 0;
+    }
+
+    .settings-content {
+        padding: 17px;
+    }
+
+    .form-grid {
+        grid-template-columns: 1fr;
+        gap: 0;
+    }
+
+    .settings-menu {
+        grid-template-columns: 1fr;
+    }
+
+    .logout-section {
+        align-items: flex-start;
+        flex-direction: column;
+    }
+}
