@@ -1,4 +1,3 @@
-
 const scholarships = [
     {
         id: 1,
@@ -89,7 +88,9 @@ const noResults = document.getElementById("noResults");
 
 // Get saved scholarships
 function getSavedScholarships() {
-    return JSON.parse(localStorage.getItem("savedScholarshipIds") || "[]");
+    return JSON.parse(
+        localStorage.getItem("savedScholarshipIds") || "[]"
+    );
 }
 
 // Display scholarships
@@ -109,12 +110,24 @@ function displayScholarships() {
         return categoryMatch && searchMatch;
     });
 
+    // Calculate relevance for each scholarship
+    filtered = filtered.map(item => ({
+        ...item,
+        relevance: calculateRelevance(item, "scholarship")
+    }));
+
+    // Sort scholarships
     const sortValue = document.getElementById("sortSelect").value;
 
     if (sortValue === "amount") {
         filtered.sort((a, b) => b.amount - a.amount);
     } else if (sortValue === "name") {
         filtered.sort((a, b) => a.name.localeCompare(b.name));
+    } else {
+        // Default: show most relevant scholarships first
+        filtered.sort(
+            (a, b) => b.relevance.score - a.relevance.score
+        );
     }
 
     const savedIds = getSavedScholarships();
@@ -124,6 +137,7 @@ function displayScholarships() {
 
     noResults.hidden = filtered.length !== 0;
 
+    // Display scholarship cards
     container.innerHTML = filtered.map(item => `
         <div class="scholarship-card">
 
@@ -131,15 +145,30 @@ function displayScholarships() {
                 <div class="card-icon ${item.iconClass}">
                     ${item.icon}
                 </div>
-                <span class="type-label">${item.category}</span>
+
+                <span class="type-label">
+                    ${item.category}
+                </span>
             </div>
 
             <h3>${item.name}</h3>
             <p class="provider">${item.provider}</p>
 
+            <div class="relevance-badge relevance-${item.relevance.color}">
+                ${item.relevance.level} Relevance · ${item.relevance.score}%
+            </div>
+
+            <p class="relevance-reason">
+                ${item.relevance.reasons.join(" • ")}
+            </p>
+
             <div class="amount">
                 ${item.amountText}
-                <small>${item.type === "Loan" ? "loan facility" : "scholarship support"}</small>
+                <small>
+                    ${item.type === "Loan"
+                        ? "loan facility"
+                        : "scholarship support"}
+                </small>
             </div>
 
             <div class="eligibility">
@@ -147,7 +176,9 @@ function displayScholarships() {
                 ${item.eligibility}
             </div>
 
-            <p class="deadline">📅 Deadline: ${item.deadline}</p>
+            <p class="deadline">
+                📅 Deadline: ${item.deadline}
+            </p>
 
             <div class="card-actions">
                 <button class="details-btn"
@@ -189,7 +220,7 @@ searchInput.addEventListener("input", displayScholarships);
 document.getElementById("sortSelect")
     .addEventListener("change", displayScholarships);
 
-// Save and unsave
+// Save and unsave scholarships
 function toggleSave(id) {
     let saved = getSavedScholarships();
 
@@ -199,13 +230,17 @@ function toggleSave(id) {
         saved.push(id);
     }
 
-    localStorage.setItem("savedScholarshipIds", JSON.stringify(saved));
+    localStorage.setItem(
+        "savedScholarshipIds",
+        JSON.stringify(saved)
+    );
+
     localStorage.setItem("savedScholarships", saved.length);
 
     displayScholarships();
 }
 
-// View details
+// View scholarship details
 function viewScholarship(id) {
     const selected = scholarships.find(item => item.id === id);
 
