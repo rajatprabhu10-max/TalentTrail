@@ -1,0 +1,98 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>TalentTrail | Events</title>
+    <link rel="stylesheet" href="events.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+</head>
+<body>
+
+<div class="layout">
+
+    <aside class="sidebar">
+        <div class="logo">Talent<span>Trail.</span></div>
+        <p class="menu-title">MENU</p>
+
+        <nav>
+            <a href="dashboard.html">▦ Dashboard</a>
+            <a href="profile.html">♙ My Profile</a>
+            <a href="events.html" class="active">◷ Events</a>
+            <a href="scholarships.html">🎓 Scholarships</a>
+            <a href="calendar.html">▣ Calendar</a>
+            <a href="applications.html">▤ My Applications</a>
+            <a href="documents.html">▧ My Documents</a>
+            <a href="helpbot.html">✧ AI Helpbot</a>
+            <a href="settings.html">⚙ Settings</a>
+        </nav>
+
+        <div class="sidebar-bottom">
+            <p>Make your potential count.</p>
+            <small>Explore. Apply. Achieve.</small>
+        </div>
+    </aside>
+
+    <main class="main-content">
+
+        <header class="topbar">
+            <div>
+                <h2>Events & Opportunities</h2>
+                <p>Discover events that help you learn, grow and connect.</p>
+            </div>
+            <div class="user-avatar">S</div>
+        </header>
+
+        <section class="hero">
+            <div>
+                <span class="hero-label">DISCOVER YOUR NEXT OPPORTUNITY</span>
+                <h1>Find Events That <br>Inspire You ✨</h1>
+                <p>Explore hackathons, workshops, volunteering and more.</p>
+            </div>
+            <div class="hero-icon">🚀</div>
+        </section>
+
+        <!-- Search -->
+        <section class="search-section">
+            <input type="text" id="searchInput"
+                   placeholder="Search events by name or location...">
+            <button onclick="searchEvents()">Search</button>
+        </section>
+
+        <!-- Filters -->
+        <section class="filters">
+            <button class="filter-btn active" data-category="All">All Events</button>
+            <button class="filter-btn" data-category="Hackathon">Hackathons</button>
+            <button class="filter-btn" data-category="Workshop">Workshops</button>
+            <button class="filter-btn" data-category="Volunteering">Volunteering</button>
+            <button class="filter-btn" data-category="Games">Games & Orientation</button>
+        </section>
+
+        <!-- Results -->
+        <section class="events-heading">
+            <div>
+                <h2>Explore Events</h2>
+                <p id="resultCount">Discover opportunities around you.</p>
+            </div>
+            <select id="sortSelect">
+                <option value="default">Sort By: Default</option>
+                <option value="name">Name: A to Z</option>
+            </select>
+        </section>
+
+        <section class="events-grid" id="eventsContainer"></section>
+
+        <div id="noResults" class="no-results" hidden>
+            <h3>No events found</h3>
+            <p>Try changing your search or category filter.</p>
+        </div>
+
+        <footer>© 2026 TalentTrail. Discover your potential.</footer>
+
+    </main>
+</div>
+
+<script src="events.js"></script>
+</body>
+</html>

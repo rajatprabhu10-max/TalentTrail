@@ -1,0 +1,202 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>TalentTrail | Dashboard</title>
+    <link rel="stylesheet" href="dashboard.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+</head>
+<body>
+
+<div class="layout">
+
+    <!-- Sidebar -->
+    <aside class="sidebar">
+        <div class="logo">Talent<span>Trail.</span></div>
+
+        <p class="menu-title">MENU</p>
+
+        <nav>
+            <a href="dashboard.html" class="active">▦ Dashboard</a>
+            <a href="profile.html">♙ My Profile</a>
+            <a href="events.html">◷ Events</a>
+            <a href="scholarships.html">🎓 Scholarships</a>
+            <a href="calendar.html">▣ Calendar</a>
+            <a href="applications.html">▤ My Applications</a>
+            <a href="documents.html">▧ My Documents</a>
+            <a href="helpbot.html">✧ AI Helpbot</a>
+            <a href="settings.html">⚙ Settings</a>
+        </nav>
+
+        <div class="sidebar-bottom">
+            <p>Make your potential count.</p>
+            <small>Explore. Apply. Achieve.</small>
+        </div>
+    </aside>
+
+    <!-- Main Content -->
+    <main class="main-content">
+
+        <header class="topbar">
+            <div>
+                <h2>Dashboard</h2>
+                <p>Your opportunities, all in one place.</p>
+            </div>
+
+            <div class="user-info">
+                <div class="avatar">S</div>
+                <div>
+                    <strong>Student</strong>
+                    <small>Student Account</small>
+                </div>
+            </div>
+        </header>
+
+        <section class="welcome">
+            <div>
+                <p class="welcome-label">YOUR JOURNEY STARTS HERE</p>
+                <h1>Welcome back, <span>Student!</span> 👋</h1>
+                <p>Discover opportunities, build your skills and achieve your goals.</p>
+                <button onclick="window.location.href='events.html'">
+                    Explore Opportunities →
+                </button>
+            </div>
+            <div class="welcome-icon">🚀</div>
+        </section>
+
+        <!-- Statistics -->
+        <section class="stats">
+            <div class="stat-card">
+                <div class="stat-icon purple">▣</div>
+                <p>Registered Events</p>
+                <h2 id="eventCount">0</h2>
+                <small>Your event registrations</small>
+            </div>
+
+            <div class="stat-card">
+                <div class="stat-icon blue">▤</div>
+                <p>Applications</p>
+                <h2 id="applicationCount">0</h2>
+                <small>Your submitted applications</small>
+            </div>
+
+            <div class="stat-card">
+                <div class="stat-icon orange">🎓</div>
+                <p>Saved Scholarships</p>
+                <h2 id="scholarshipCount">0</h2>
+                <small>Scholarships saved for later</small>
+            </div>
+
+            <div class="stat-card">
+                <div class="stat-icon green">✓</div>
+                <p>Profile Completion</p>
+                <h2 id="profilePercent">0%</h2>
+                <small>Complete your student profile</small>
+            </div>
+        </section>
+
+        <!-- Opportunities -->
+        <section class="section">
+            <div class="section-heading">
+                <div>
+                    <h2>Explore Opportunities</h2>
+                    <p>Find something that matches your interests.</p>
+                </div>
+                <a href="events.html">View all →</a>
+            </div>
+
+            <div class="opportunity-grid">
+                <div class="opportunity-card">
+                    <div class="op-icon purple-bg">💻</div>
+                    <h3>Hackathons</h3>
+                    <p>Showcase your coding skills and build innovative solutions.</p>
+                    <a href="events.html">Explore Hackathons →</a>
+                </div>
+
+                <div class="opportunity-card">
+                    <div class="op-icon orange-bg">🎓</div>
+                    <h3>Scholarships</h3>
+                    <p>Discover financial support for your education.</p>
+                    <a href="scholarships.html">Find Scholarships →</a>
+                </div>
+
+                <div class="opportunity-card">
+                    <div class="op-icon green-bg">🤝</div>
+                    <h3>Volunteering</h3>
+                    <p>Make a difference while gaining valuable experience.</p>
+                    <a href="events.html">Explore Events →</a>
+                </div>
+            </div>
+        </section>
+
+        <!-- Upcoming Events -->
+        <section class="section">
+            <div class="section-heading">
+                <div>
+                    <h2>Upcoming Events</h2>
+                    <p>Opportunities you might be interested in.</p>
+                </div>
+                <a href="events.html">View all →</a>
+            </div>
+
+            <div class="event-list" id="eventList"></div>
+        </section>
+
+        <!-- Bottom Section -->
+        <section class="bottom-grid">
+
+            <div class="panel">
+                <div class="section-heading">
+                    <div>
+                        <h2>Recommended Scholarships</h2>
+                        <p>Financial opportunities for students.</p>
+                    </div>
+                    <a href="scholarships.html">View all →</a>
+                </div>
+
+                <div id="scholarshipList"></div>
+            </div>
+
+            <div class="panel deadline-panel">
+                <h2>Important Deadlines</h2>
+                <p>Don't miss these dates.</p>
+
+                <div class="deadline">
+                    <div class="date-box">
+                        <strong>15</strong>
+                        <small>JAN</small>
+                    </div>
+                    <div>
+                        <strong>Hackathon Registration</strong>
+                        <small>Event registration deadline</small>
+                    </div>
+                </div>
+
+                <div class="deadline">
+                    <div class="date-box">
+                        <strong>20</strong>
+                        <small>JAN</small>
+                    </div>
+                    <div>
+                        <strong>Scholarship Application</strong>
+                        <small>Last date to apply</small>
+                    </div>
+                </div>
+
+                <a href="calendar.html" class="calendar-link">Open Calendar →</a>
+            </div>
+
+        </section>
+
+        <footer>
+            © 2026 TalentTrail. Discover your potential.
+        </footer>
+
+    </main>
+</div>
+
+<script src="dashboard.js"></script>
+</body>
+</html>

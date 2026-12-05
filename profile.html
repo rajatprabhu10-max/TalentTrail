@@ -1,0 +1,392 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My Profile | TalentTrail</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+</head>
+<body>
+
+<div class="layout">
+
+    <!-- SIDEBAR -->
+    <aside class="sidebar">
+        <div class="logo">Talent<span>Trail</span></div>
+
+        <div class="menu-label">WORKSPACE</div>
+
+        <nav>
+            <a href="index.html" class="nav-link">▦ Dashboard</a>
+            <a href="#profile" class="nav-link active">◉ My Profile</a>
+            <a href="#academic" class="nav-link">▤ Academic Details</a>
+            <a href="#skills" class="nav-link">✧ Skills & Certifications</a>
+            <a href="#achievements" class="nav-link">🏆 Achievements & Events</a>
+            <a href="#social" class="nav-link">↗ Social Links</a>
+            <a href="#privacy" class="nav-link">⚙ Privacy Settings</a>
+        </nav>
+
+        <div class="sidebar-bottom">
+            <div class="help-card">
+                <div class="help-icon">?</div>
+                <strong>Need help?</strong>
+                <p>Manage your student identity in one place.</p>
+            </div>
+            <a href="index.html" class="back-link">← Back to Home</a>
+        </div>
+    </aside>
+
+    <!-- MAIN CONTENT -->
+    <main class="main-content">
+
+        <header class="topbar">
+            <div>
+                <p class="breadcrumb">Workspace / My Profile</p>
+                <h2>My Profile</h2>
+            </div>
+            <div class="topbar-right">
+                <span class="status"><span></span> Profile Active</span>
+                <div class="top-avatar">S</div>
+            </div>
+        </header>
+
+        <!-- PROFILE HEADER -->
+        <section class="profile-card" id="profile">
+            <div class="cover"></div>
+            <div class="profile-main">
+                <div class="profile-avatar" id="avatar">S</div>
+
+                <div class="profile-info">
+                    <div class="name-row">
+                        <h1 id="displayName">Student Name</h1>
+                        <span class="verified">✓ Student</span>
+                    </div>
+                    <p id="displayUsername">@student_username</p>
+                    <p class="college">🎓 BMS College of Engineering, Bengaluru</p>
+                    <p class="department">Computer Science & Engineering · First Year</p>
+                </div>
+
+                <button class="primary-btn" id="editBtn">✎ Edit Profile</button>
+            </div>
+
+            <div class="profile-bottom">
+                <span>◉ Public Profile</span>
+                <span>Member since 2026</span>
+            </div>
+        </section>
+
+        <!-- PROFILE COMPLETION -->
+        <section class="completion-card">
+            <div class="completion-heading">
+                <div>
+                    <h3>Profile Completion</h3>
+                    <p>Complete your profile to showcase your potential.</p>
+                </div>
+                <strong id="completionPercent">65%</strong>
+            </div>
+            <div class="progress-track">
+                <div class="progress-fill" id="progressFill"></div>
+            </div>
+            <div class="completion-footer">
+                <span>Keep adding your information</span>
+                <span>Almost there!</span>
+            </div>
+        </section>
+
+        <!-- PERSONAL INFORMATION -->
+        <section class="content-card" id="personal">
+            <div class="section-heading">
+                <div>
+                    <h3>Personal Information</h3>
+                    <p>Your basic student information</p>
+                </div>
+                <button class="text-btn" onclick="openEdit()">Edit details ↗</button>
+            </div>
+
+            <div class="info-grid">
+                <div class="info-item">
+                    <label>Full Name</label>
+                    <strong id="personalName">Student Name</strong>
+                </div>
+                <div class="info-item">
+                    <label>Email Address</label>
+                    <strong id="email">student@example.com</strong>
+                </div>
+                <div class="info-item">
+                    <label>Mobile Number</label>
+                    <strong id="phone">Not added</strong>
+                </div>
+                <div class="info-item">
+                    <label>Date of Birth</label>
+                    <strong id="dob">Not added</strong>
+                </div>
+                <div class="info-item">
+                    <label>Address</label>
+                    <strong id="address">Not added</strong>
+                </div>
+                <div class="info-item">
+                    <label>Username</label>
+                    <strong id="username">@student_username</strong>
+                </div>
+            </div>
+
+            <div class="about-box">
+                <label>ABOUT ME</label>
+                <p id="about">Add a short introduction about yourself, your interests and your goals.</p>
+            </div>
+        </section>
+
+        <!-- ACADEMIC DETAILS -->
+        <section class="content-card" id="academic">
+            <div class="section-heading">
+                <div>
+                    <h3>Academic Details</h3>
+                    <p>Your educational background</p>
+                </div>
+                <span class="section-icon">▤</span>
+            </div>
+
+            <div class="info-grid">
+                <div class="info-item">
+                    <label>College</label>
+                    <strong id="college">BMS College of Engineering</strong>
+                </div>
+                <div class="info-item">
+                    <label>University</label>
+                    <strong id="university">Autonomous</strong>
+                </div>
+                <div class="info-item">
+                    <label>Degree</label>
+                    <strong id="degree">B.E.</strong>
+                </div>
+                <div class="info-item">
+                    <label>Department</label>
+                    <strong id="department">Computer Science & Engineering</strong>
+                </div>
+                <div class="info-item">
+                    <label>Current Year</label>
+                    <strong id="year">First Year</strong>
+                </div>
+                <div class="info-item">
+                    <label>Semester</label>
+                    <strong id="semester">First Semester</strong>
+                </div>
+                <div class="info-item">
+                    <label>USN / Student ID</label>
+                    <strong id="usn">Not added</strong>
+                </div>
+            </div>
+        </section>
+
+        <!-- SKILLS -->
+        <section class="content-card" id="skills">
+            <div class="section-heading">
+                <div>
+                    <h3>Skills & Certifications</h3>
+                    <p>Showcase what you have learned</p>
+                </div>
+                <button class="text-btn" onclick="addSkill()">+ Add Skill</button>
+            </div>
+
+            <h4 class="subheading">Technical Skills</h4>
+            <div class="tags" id="technicalSkills">
+                <span>HTML</span>
+                <span>CSS</span>
+                <span>JavaScript</span>
+                <span>Python</span>
+            </div>
+
+            <h4 class="subheading">Non-Technical Skills</h4>
+            <div class="tags" id="softSkills">
+                <span>Communication</span>
+                <span>Teamwork</span>
+                <span>Leadership</span>
+            </div>
+
+            <div class="certificate-heading">
+                <h4 class="subheading">Certificates</h4>
+                <label class="upload-btn">
+                    + Add Certificate
+                    <input type="file" id="certificateUpload" accept=".pdf,.png,.jpg,.jpeg" hidden>
+                </label>
+            </div>
+
+            <div class="certificate-list" id="certificateList">
+                <p class="empty-message">No certificates added yet.</p>
+            </div>
+        </section>
+
+        <!-- ACHIEVEMENTS -->
+        <section class="content-card" id="achievements">
+            <div class="section-heading">
+                <div>
+                    <h3>Achievements & Events</h3>
+                    <p>Your participation and accomplishments</p>
+                </div>
+                <button class="text-btn" onclick="addAchievement()">+ Add Achievement</button>
+            </div>
+
+            <div class="achievement-list" id="achievementList">
+                <div class="empty-message">Your achievements and event history will appear here.</div>
+            </div>
+        </section>
+
+        <!-- SOCIAL LINKS -->
+        <section class="content-card" id="social">
+            <div class="section-heading">
+                <div>
+                    <h3>Social & Professional Links</h3>
+                    <p>Connect your professional profiles</p>
+                </div>
+                <button class="text-btn" onclick="editSocial()">✎ Edit Links</button>
+            </div>
+
+            <div class="social-grid" id="socialList">
+                <div class="social-item"><span>in</span><div><strong>LinkedIn</strong><p>Not added</p></div></div>
+                <div class="social-item"><span>GH</span><div><strong>GitHub</strong><p>Not added</p></div></div>
+                <div class="social-item"><span>LC</span><div><strong>LeetCode</strong><p>Not added</p></div></div>
+                <div class="social-item"><span>IG</span><div><strong>Instagram</strong><p>Not added</p></div></div>
+            </div>
+        </section>
+
+        <!-- HOBBIES -->
+        <section class="content-card" id="interests">
+            <div class="section-heading">
+                <div>
+                    <h3>Hobbies & Interests</h3>
+                    <p>Things you enjoy and explore</p>
+                </div>
+                <button class="text-btn" onclick="editInterests()">✎ Edit</button>
+            </div>
+            <div class="tags" id="interestList">
+                <span>Reading</span>
+                <span>Technology</span>
+                <span>Learning new skills</span>
+            </div>
+        </section>
+
+        <!-- PRIVACY -->
+        <section class="content-card" id="privacy">
+            <div class="section-heading">
+                <div>
+                    <h3>Profile Privacy</h3>
+                    <p>Control what other people can see</p>
+                </div>
+            </div>
+
+            <div class="privacy-row">
+                <div>
+                    <strong>Public Profile</strong>
+                    <p>Allow others to view your student profile.</p>
+                </div>
+                <label class="switch">
+                    <input type="checkbox" id="publicToggle" checked>
+                    <span class="slider"></span>
+                </label>
+            </div>
+
+            <div class="privacy-row">
+                <div>
+                    <strong>Show Academic Details</strong>
+                    <p>Display your education information publicly.</p>
+                </div>
+                <label class="switch">
+                    <input type="checkbox" id="academicToggle" checked>
+                    <span class="slider"></span>
+                </label>
+            </div>
+
+            <div class="privacy-row">
+                <div>
+                    <strong>Show Skills & Certificates</strong>
+                    <p>Allow visitors to view your skills and certificates.</p>
+                </div>
+                <label class="switch">
+                    <input type="checkbox" id="skillsToggle" checked>
+                    <span class="slider"></span>
+                </label>
+            </div>
+
+            <div class="privacy-row">
+                <div>
+                    <strong>Show Achievements</strong>
+                    <p>Display your achievements and event history.</p>
+                </div>
+                <label class="switch">
+                    <input type="checkbox" id="achievementToggle" checked>
+                    <span class="slider"></span>
+                </label>
+            </div>
+
+            <div class="privacy-note">
+                🔒 Your phone number, personal email, address and private documents are not displayed in this public profile preview.
+            </div>
+        </section>
+
+        <footer>
+            © 2026 TalentTrail. Empowering student growth.
+        </footer>
+
+    </main>
+</div>
+
+<!-- EDIT PROFILE MODAL -->
+<div class="modal-overlay" id="editModal">
+    <div class="modal">
+        <div class="modal-heading">
+            <div>
+                <h2>Edit Profile</h2>
+                <p>Update your personal information.</p>
+            </div>
+            <button class="close-btn" onclick="closeEdit()">✕</button>
+        </div>
+
+        <form id="profileForm">
+            <div class="form-grid">
+                <div class="form-group">
+                    <label>Full Name</label>
+                    <input type="text" id="editName" required>
+                </div>
+                <div class="form-group">
+                    <label>Username</label>
+                    <input type="text" id="editUsername" required>
+                </div>
+                <div class="form-group">
+                    <label>Email</label>
+                    <input type="email" id="editEmail">
+                </div>
+                <div class="form-group">
+                    <label>Mobile Number</label>
+                    <input type="tel" id="editPhone">
+                </div>
+                <div class="form-group">
+                    <label>Date of Birth</label>
+                    <input type="date" id="editDob">
+                </div>
+                <div class="form-group">
+                    <label>Address</label>
+                    <input type="text" id="editAddress">
+                </div>
+            </div>
+
+            <div class="form-group">
+                <label>About Me</label>
+                <textarea id="editAbout" rows="4" placeholder="Write something about yourself..."></textarea>
+            </div>
+
+            <div class="modal-actions">
+                <button type="button" class="cancel-btn" onclick="closeEdit()">Cancel</button>
+                <button type="submit" class="primary-btn">Save Changes</button>
+            </div>
+        </form>
+    </div>
+</div>
+
+<div class="toast" id="toast">Changes saved successfully!</div>
+
+<script src="profile.js"></script>
+</body>
+</html>

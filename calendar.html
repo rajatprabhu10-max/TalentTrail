@@ -1,0 +1,118 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>TalentTrail | Calendar</title>
+    <link rel="stylesheet" href="calendar.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+</head>
+<body>
+
+<div class="layout">
+
+    <aside class="sidebar">
+        <div class="logo">Talent<span>Trail.</span></div>
+        <p class="menu-title">MENU</p>
+
+        <nav>
+            <a href="dashboard.html">▦ Dashboard</a>
+            <a href="profile.html">♙ My Profile</a>
+            <a href="events.html">◷ Events</a>
+            <a href="scholarships.html">🎓 Scholarships</a>
+            <a href="calendar.html" class="active">▣ Calendar</a>
+            <a href="applications.html">▤ My Applications</a>
+            <a href="documents.html">▧ My Documents</a>
+            <a href="helpbot.html">✧ AI Helpbot</a>
+            <a href="settings.html">⚙ Settings</a>
+        </nav>
+
+        <div class="sidebar-bottom">
+            <p>Make your potential count.</p>
+            <small>Explore. Apply. Achieve.</small>
+        </div>
+    </aside>
+
+    <main class="main-content">
+
+        <header class="topbar">
+            <div>
+                <h2>My Calendar</h2>
+                <p>Keep track of your events and important deadlines.</p>
+            </div>
+            <div class="user-avatar">S</div>
+        </header>
+
+        <section class="hero">
+            <div>
+                <span>STAY ORGANIZED</span>
+                <h1>Never Miss an<br>Important Date! 📅</h1>
+                <p>Manage your events, applications and scholarship deadlines.</p>
+            </div>
+            <div class="hero-icon">🗓️</div>
+        </section>
+
+        <section class="calendar-layout">
+
+            <div class="calendar-panel">
+
+                <div class="calendar-header">
+                    <button id="prevMonth">‹</button>
+                    <h2 id="monthYear"></h2>
+                    <button id="nextMonth">›</button>
+                </div>
+
+                <div class="weekdays">
+                    <span>Sun</span>
+                    <span>Mon</span>
+                    <span>Tue</span>
+                    <span>Wed</span>
+                    <span>Thu</span>
+                    <span>Fri</span>
+                    <span>Sat</span>
+                </div>
+
+                <div class="calendar-days" id="calendarDays"></div>
+
+                <div class="legend">
+                    <span><i class="event-dot"></i> Events</span>
+                    <span><i class="scholarship-dot"></i> Scholarships</span>
+                    <span><i class="application-dot"></i> Applications</span>
+                </div>
+
+            </div>
+
+            <div class="activity-panel">
+                <h2>Selected Date</h2>
+                <p id="selectedDate">Select a date to view activities.</p>
+
+                <div id="activityList">
+                    <div class="empty-state">
+                        <span>📅</span>
+                        <p>Select a date on the calendar to see your activities.</p>
+                    </div>
+                </div>
+            </div>
+
+        </section>
+
+        <section class="upcoming-section">
+            <div class="section-heading">
+                <div>
+                    <h2>Upcoming Activities</h2>
+                    <p>Your next important dates.</p>
+                </div>
+            </div>
+
+            <div id="upcomingList" class="upcoming-list"></div>
+        </section>
+
+        <footer>© 2026 TalentTrail. Discover your potential.</footer>
+
+    </main>
+</div>
+
+<script src="calendar.js"></script>
+</body>
+</html>

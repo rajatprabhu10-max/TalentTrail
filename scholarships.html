@@ -1,0 +1,101 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>TalentTrail | Scholarships</title>
+    <link rel="stylesheet" href="scholarships.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+</head>
+<body>
+
+<div class="layout">
+
+    <aside class="sidebar">
+        <div class="logo">Talent<span>Trail.</span></div>
+        <p class="menu-title">MENU</p>
+
+        <nav>
+            <a href="dashboard.html">▦ Dashboard</a>
+            <a href="profile.html">♙ My Profile</a>
+            <a href="events.html">◷ Events</a>
+            <a href="scholarships.html" class="active">🎓 Scholarships</a>
+            <a href="calendar.html">▣ Calendar</a>
+            <a href="applications.html">▤ My Applications</a>
+            <a href="documents.html">▧ My Documents</a>
+            <a href="helpbot.html">✧ AI Helpbot</a>
+            <a href="settings.html">⚙ Settings</a>
+        </nav>
+
+        <div class="sidebar-bottom">
+            <p>Make your potential count.</p>
+            <small>Explore. Apply. Achieve.</small>
+        </div>
+    </aside>
+
+    <main class="main-content">
+
+        <header class="topbar">
+            <div>
+                <h2>Scholarships & Financial Aid</h2>
+                <p>Find financial support to achieve your educational goals.</p>
+            </div>
+            <div class="user-avatar">S</div>
+        </header>
+
+        <section class="hero">
+            <div>
+                <span class="hero-label">INVEST IN YOUR FUTURE</span>
+                <h1>Your Dreams Deserve<br>Financial Support 🎓</h1>
+                <p>Explore scholarships, grants and education loan opportunities.</p>
+            </div>
+            <div class="hero-icon">🏆</div>
+        </section>
+
+        <!-- Search -->
+        <section class="search-section">
+            <input type="text" id="searchInput"
+                placeholder="Search scholarships by name or provider...">
+            <button id="searchBtn">Search</button>
+        </section>
+
+        <!-- Categories -->
+        <section class="category-section">
+            <button class="category-btn active" data-category="All">All Opportunities</button>
+            <button class="category-btn" data-category="Government">Government</button>
+            <button class="category-btn" data-category="Private">Private</button>
+            <button class="category-btn" data-category="Free">Free Scholarships</button>
+            <button class="category-btn" data-category="Loan">Education Loans</button>
+        </section>
+
+        <!-- Filters -->
+        <section class="filter-row">
+            <div>
+                <h2>Explore Scholarships</h2>
+                <p id="resultCount">Find opportunities that match your profile.</p>
+            </div>
+
+            <select id="sortSelect">
+                <option value="default">Sort: Default</option>
+                <option value="amount">Amount: High to Low</option>
+                <option value="name">Name: A to Z</option>
+            </select>
+        </section>
+
+        <!-- Cards -->
+        <section class="scholarship-grid" id="scholarshipContainer"></section>
+
+        <div id="noResults" class="no-results" hidden>
+            <h3>No opportunities found</h3>
+            <p>Try another search or category.</p>
+        </div>
+
+        <footer>© 2026 TalentTrail. Discover your potential.</footer>
+
+    </main>
+</div>
+
+<script src="scholarships.js"></script>
+</body>
+</html>

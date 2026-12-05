@@ -1,0 +1,514 @@
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Inter', sans-serif;
+    background: #f7f8fc;
+    color: #20243a;
+}
+
+.layout {
+    display: flex;
+    min-height: 100vh;
+}
+
+/* Sidebar */
+.sidebar {
+    width: 245px;
+    background: white;
+    padding: 30px 20px;
+    display: flex;
+    flex-direction: column;
+    border-right: 1px solid #eceef4;
+    position: fixed;
+    height: 100vh;
+}
+
+.logo {
+    font-size: 25px;
+    font-weight: 800;
+    margin-bottom: 45px;
+}
+
+.logo span {
+    color: #7664e8;
+}
+
+.menu-title {
+    font-size: 11px;
+    color: #9a9eb0;
+    font-weight: 700;
+    letter-spacing: 1px;
+    margin-bottom: 15px;
+}
+
+nav {
+    display: flex;
+    flex-direction: column;
+    gap: 7px;
+}
+
+nav a {
+    text-decoration: none;
+    color: #70758b;
+    padding: 13px 14px;
+    border-radius: 9px;
+    font-size: 14px;
+    font-weight: 500;
+    transition: 0.3s;
+}
+
+nav a:hover,
+nav a.active {
+    background: #f0edff;
+    color: #725fe5;
+}
+
+.sidebar-bottom {
+    margin-top: auto;
+    background: #f5f2ff;
+    padding: 18px;
+    border-radius: 12px;
+}
+
+.sidebar-bottom p {
+    font-size: 13px;
+    font-weight: 700;
+    margin-bottom: 7px;
+}
+
+.sidebar-bottom small {
+    color: #85819e;
+}
+
+/* Main */
+.main-content {
+    margin-left: 245px;
+    width: calc(100% - 245px);
+    padding: 30px 40px;
+}
+
+.topbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 28px;
+}
+
+.topbar h2 {
+    font-size: 23px;
+}
+
+.topbar p,
+.section-heading p {
+    color: #9296a8;
+    font-size: 13px;
+    margin-top: 6px;
+}
+
+.user-info {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+}
+
+.avatar {
+    width: 42px;
+    height: 42px;
+    background: #7664e8;
+    color: white;
+    display: grid;
+    place-items: center;
+    border-radius: 50%;
+    font-weight: 700;
+}
+
+.user-info strong,
+.user-info small {
+    display: block;
+}
+
+.user-info strong {
+    font-size: 13px;
+}
+
+.user-info small {
+    color: #9296a8;
+    font-size: 11px;
+    margin-top: 4px;
+}
+
+/* Welcome */
+.welcome {
+    background: linear-gradient(110deg, #7060df, #9b82ef);
+    border-radius: 17px;
+    padding: 35px;
+    color: white;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 28px;
+}
+
+.welcome-label {
+    font-size: 10px;
+    letter-spacing: 1.5px;
+    font-weight: 700;
+    opacity: 0.8;
+}
+
+.welcome h1 {
+    font-size: 27px;
+    margin: 12px 0;
+}
+
+.welcome h1 span {
+    color: #fff2a9;
+}
+
+.welcome p:not(.welcome-label) {
+    font-size: 13px;
+    opacity: 0.9;
+}
+
+.welcome button {
+    margin-top: 22px;
+    background: white;
+    color: #725fe5;
+    border: none;
+    padding: 12px 19px;
+    border-radius: 8px;
+    font-weight: 700;
+    cursor: pointer;
+}
+
+.welcome-icon {
+    font-size: 65px;
+    padding-right: 25px;
+}
+
+/* Statistics */
+.stats {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 18px;
+    margin-bottom: 35px;
+}
+
+.stat-card,
+.opportunity-card,
+.panel {
+    background: white;
+    border: 1px solid #eceef4;
+    border-radius: 13px;
+    padding: 21px;
+}
+
+.stat-icon,
+.op-icon {
+    width: 42px;
+    height: 42px;
+    display: grid;
+    place-items: center;
+    border-radius: 10px;
+    font-size: 19px;
+    margin-bottom: 17px;
+}
+
+.purple { background: #f0edff; color: #7664e8; }
+.blue { background: #e9f3ff; color: #4285dc; }
+.orange { background: #fff2e7; color: #ef984e; }
+.green { background: #e7f8ef; color: #37a876; }
+
+.stat-card p {
+    color: #777c90;
+    font-size: 12px;
+}
+
+.stat-card h2 {
+    font-size: 26px;
+    margin: 9px 0;
+}
+
+.stat-card small {
+    color: #a1a4b2;
+    font-size: 10px;
+}
+
+/* Sections */
+.section {
+    margin-bottom: 35px;
+}
+
+.section-heading {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 19px;
+}
+
+.section-heading h2,
+.panel h2 {
+    font-size: 17px;
+}
+
+.section-heading a,
+.opportunity-card a,
+.calendar-link {
+    color: #7664e8;
+    font-size: 12px;
+    font-weight: 700;
+    text-decoration: none;
+}
+
+/* Opportunity cards */
+.opportunity-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 18px;
+}
+
+.opportunity-card h3 {
+    font-size: 15px;
+    margin-bottom: 9px;
+}
+
+.opportunity-card p {
+    font-size: 12px;
+    color: #85899a;
+    line-height: 1.7;
+    min-height: 61px;
+    margin-bottom: 13px;
+}
+
+.purple-bg { background: #f0edff; }
+.orange-bg { background: #fff2e7; }
+.green-bg { background: #e7f8ef; }
+
+/* Events */
+.event-list {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 15px;
+}
+
+.event-item {
+    background: white;
+    border: 1px solid #eceef4;
+    padding: 18px;
+    border-radius: 12px;
+    display: flex;
+    gap: 14px;
+}
+
+.event-icon {
+    width: 45px;
+    height: 45px;
+    display: grid;
+    place-items: center;
+    background: #f0edff;
+    border-radius: 10px;
+    font-size: 20px;
+    flex-shrink: 0;
+}
+
+.event-item h3 {
+    font-size: 13px;
+    margin-bottom: 7px;
+}
+
+.event-item p {
+    color: #9195a5;
+    font-size: 11px;
+    margin-bottom: 9px;
+}
+
+.event-tag {
+    color: #36a579;
+    background: #e8f8f0;
+    padding: 5px 8px;
+    border-radius: 5px;
+    font-size: 10px;
+}
+
+/* Bottom */
+.bottom-grid {
+    display: grid;
+    grid-template-columns: 1.4fr 1fr;
+    gap: 18px;
+    margin-bottom: 35px;
+}
+
+.panel {
+    padding: 23px;
+}
+
+.scholarship-item {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 17px 0;
+    border-bottom: 1px solid #f0f0f4;
+}
+
+.scholarship-item:last-child {
+    border-bottom: none;
+}
+
+.scholarship-item strong {
+    font-size: 12px;
+}
+
+.scholarship-item small {
+    display: block;
+    color: #999dad;
+    margin-top: 6px;
+    font-size: 10px;
+}
+
+.scholarship-item span {
+    color: #36a579;
+    font-size: 10px;
+    font-weight: 700;
+}
+
+.deadline-panel > p {
+    color: #999dad;
+    font-size: 12px;
+    margin-top: 7px;
+}
+
+.deadline {
+    display: flex;
+    gap: 13px;
+    align-items: center;
+    margin-top: 23px;
+}
+
+.date-box {
+    background: #f0edff;
+    color: #7664e8;
+    width: 45px;
+    height: 48px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    border-radius: 8px;
+}
+
+.date-box strong {
+    font-size: 17px;
+}
+
+.date-box small {
+    font-size: 9px;
+}
+
+.deadline div:last-child strong {
+    font-size: 11px;
+}
+
+.deadline div:last-child small {
+    display: block;
+    color: #999dad;
+    font-size: 10px;
+    margin-top: 6px;
+}
+
+.calendar-link {
+    display: inline-block;
+    margin-top: 24px;
+}
+
+footer {
+    text-align: center;
+    color: #a0a3b1;
+    font-size: 11px;
+    padding: 15px;
+}
+
+/* Responsive */
+@media (max-width: 1050px) {
+    .stats {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .main-content {
+        padding: 25px;
+    }
+}
+
+@media (max-width: 750px) {
+    .sidebar {
+        width: 100%;
+        height: auto;
+        position: relative;
+        padding: 18px;
+    }
+
+    .layout {
+        flex-direction: column;
+    }
+
+    .logo {
+        margin-bottom: 15px;
+    }
+
+    nav {
+        display: grid;
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .sidebar-bottom {
+        display: none;
+    }
+
+    .main-content {
+        margin-left: 0;
+        width: 100%;
+        padding: 20px;
+    }
+
+    .opportunity-grid,
+    .event-list,
+    .bottom-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .welcome {
+        padding: 25px;
+    }
+
+    .welcome h1 {
+        font-size: 21px;
+    }
+
+    .welcome-icon {
+        display: none;
+    }
+}
+
+@media (max-width: 450px) {
+    .stats {
+        grid-template-columns: 1fr 1fr;
+        gap: 10px;
+    }
+
+    .stat-card {
+        padding: 14px;
+    }
+
+    .topbar {
+        align-items: flex-start;
+        gap: 12px;
+    }
+
+    .user-info {
+        gap: 7px;
+    }
+}
